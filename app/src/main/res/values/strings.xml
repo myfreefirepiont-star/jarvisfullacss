@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">J.A.R.V.I.S.</string>
+    <string name="widget_description">دسترسی سریع صوتی و متنی به دستیار هوشمند J.A.R.V.I.S.</string>
+    <string name="tile_label">فرمان به جرویس</string>
+    <string name="wake_service_channel_name">سرویس گوش‌به‌زنگ صوتی جرویس</string>
+    <string name="alarm_channel_name">زنگ بیدارباش صبحگاهی جرویس</string>
+    <string name="reminder_channel_name">یادآورها و وظایف جرویس</string>
+    <string name="safety_channel_name">هشدارهای ایمنی و سفر امن</string>
+    <string name="notification_listener_description">به جرویس اجازه می‌دهد اعلان‌های مهم را خلاصه و با تایید شما مدیریت کند.</string>
+    <string name="error_no_api_key">کلید API هوش مصنوعی تنظیم نشده است. از تنظیمات یا پنل Secrets کلید خود را وارد کنید.</string>
+    <string name="error_network_offline">اتصال اینترنت برقرار نیست. جرویس در حالت آفلاین با ابزارهای محلی فعال است.</string>
+</resources>

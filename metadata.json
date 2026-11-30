@@ -1,0 +1,6 @@
+{
+  "name": "J.A.R.V.I.S.",
+  "description": "دستیار هوشمند دوزبانه فارسی و انگلیسی J.A.R.V.I.S. با هسته هوش مصنوعی چندارائه‌دهنده، فرمان صوتی، بینایی ماشین، OCR فارسی، هشدار بیدارباش، دوبله ویدیو و مدیریت دستگاه",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
